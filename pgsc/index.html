@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PGSC: A Physical-Constraint Interface for Latent World-Model Planners</title>
+  <meta name="description" content="PGSC: a fixed readout, a margin calibrated on executed plans and a gate give a latent world-model planner a per-plan safety certificate stated in physical units. Project page.">
+  <meta property="og:title" content="PGSC: A Physical-Constraint Interface for Latent World-Model Planners">
+  <meta property="og:description" content="A per-plan physical safety certificate for planners that act inside a frozen latent world model. Preprint to follow.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f2023'/%3E%3Ctext x='16' y='22' font-family='Helvetica,Arial,sans-serif' font-size='17' font-weight='700' fill='white' text-anchor='middle'%3EEK%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .project h1 { font-size: 1.7rem; margin-bottom: 10px; }
+    .lab { color: var(--muted); margin-bottom: 6px; }
+    .status { font-weight: 600; margin-bottom: 20px; }
+    .buttons { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 28px; }
+    .btn { display: inline-block; padding: 7px 14px; border: 1px solid var(--rule); border-radius: 6px; color: var(--muted); font-size: 0.95rem; }
+    .btn.live { color: var(--accent); border-color: var(--accent); }
+    .abstract p { text-align: justify; }
+    .back { margin-top: 44px; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+<main class="project">
+
+  <header>
+    <h1>PGSC: A Physical-Constraint Interface for Latent World-Model Planners</h1>
+    <p class="lab">Machines in Motion Laboratory, New York University, Tandon School of Engineering &middot; School of Electrical Engineering, Korea University</p>
+    <p class="status">Manuscript in preparation. Preprint to follow.</p>
+    <div class="buttons" aria-label="Links">
+      <span class="btn" title="Not yet available">Paper (to follow)</span>
+      <span class="btn" title="Not yet available">Code (to follow)</span>
+      <span class="btn" title="Not yet available">Video (to follow)</span>
+    </div>
+  </header>
+
+  <section class="abstract">
+    <h2>Abstract</h2>
+    <p>Robots that plan inside a frozen latent world model still owe safety requirements stated in physical units, such as a clearance to a hazard or a keep-out in joint space. The planner never sees such a quantity, and the model&rsquo;s prediction error lets an imagined plan look feasible when the executed plan is not. A margin carried into the representation keeps its coverage and loses its meaning in units, and therefore latent filters cannot state a physical constraint and physical-space certificates assume a true state the planner lacks. This paper proposes physically grounded safety constraints (PGSC), an interface in which a fixed readout returns the constrained quantity from each predicted latent state and a gate admits only plans that clear it. The first hypothesis holds that calibrating the readout&rsquo;s error on the planner&rsquo;s own executed plans gives a per-plan certificate whose violation rate stays within the stated level, at a success cost set by readout error and not by the constraint. The second holds that the same certified quantity can serve existing model-based safety filters, such as barrier functions and reachability shields, and is stated here as planned work. The interface is tested offline on real LiDAR calibration data and in closed loop on three frozen public models and a fourth in progress, against the stock planner, a published latent filter and an exact-dynamics oracle. The certified planner removes most violating executed plans at a cost the oracle attributes to readout error, the latent filter on the same model leaves the hidden violations untouched, and the certified violation rate stays within the stated level. The physical safety guarantee of a latent planner therefore belongs at the model interface rather than inside the representation.</p>
+  </section>
+
+  <section>
+    <h2>Status</h2>
+    <p>Results, the preprint, code and a demonstration video will appear on this page as they are released.</p>
+  </section>
+
+  <p class="back"><a href="../">&larr; Eric Minwoo Kim</a></p>
+
+  <footer>Last updated December 2026</footer>
+</main>
+</body>
+</html>
